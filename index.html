@@ -3,50 +3,225 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/reset.css" />
     <link rel="stylesheet" href="./src/style.css" />
-    <title>Portfolio Template Reconstruction</title>
+    <title>Portfolio</title>
   </head>
   <body>
     <div class="page">
-      <header class="site-header">
-        <div class="container-header">
-          <a class="logo" href="#top" aria-label="Home">
-            <span>B.K.</span>
-          </a>
-          <nav class="nav" aria-label="Main navigation">
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Portfolio</a>
-            <a href="#contact">Contact Me</a>
-          </nav>
+      <header class="header">
+        <div class="conteiner">
+          <div class="header_wrap">
+            <div class="hamb">
+              <button class="hamb_field" id="hamb">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+              </button>
+            </div>
+            <a class="logo" aria-label="Home">
+              <span>B.K.</span>
+            </a>
+            <ul class="menu" id="menu">
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
         </div>
       </header>
 
-      <main id="top">
+      <div class="popup" id="popup"></div>
+
+      <main>
         <section class="my-container">
           <h2>Hi, I am</h2>
           <p>Bohdan Karpinskyi</p>
           <p>Front-end Developer</p>
           <div class="my-link-container">
-            <img src="./src/static/icons/mail.svg" alt="Mail" />
-            <img src="./src/static/icons/git.svg" alt="GitHub" />
-            <img src="./src/static/icons/lindn.svg" alt="Lindin" />
+            <a href="mailto:karpovechen@gmail.com" target="_blank"
+              ><img src="./src/static/icons/mail.svg" alt="Mail"
+            /></a>
+            <a
+              href="https://github.com/KARPOVECHEN?tab=repositories"
+              target="_blank"
+              ><img src="./src/static/icons/git.svg" alt="GitHub"
+            /></a>
+            <a
+              href="https://www.linkedin.com/in/bohdan-karpinskyi-631a693b4/"
+              target="_blank"
+              ><img src="./src/static/icons/lindn.svg" alt="Lindin"
+            /></a>
           </div>
         </section>
-        <section class="about-container">
+
+        <section id="about" class="about-container">
           <span>
-            <h2>Lorem.</h2>
+            <h2>Hello world</h2>
             <p>
-              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-              Praesentium cumque eaque quaerat sint tenetur error omnis in
-              distinctio! Inventore, ipsa.
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi
+              modi labore doloremque ipsam assumenda vitae vel illo ex quae
+              placeat?
             </p>
-            <a href="">READ MORE</a>
+            <a href="#contact">MORE</a>
           </span>
+        </section>
+
+        <section id="skills" class="skills-container">
+          <h2 class="main-title">SKILLS</h2>
+
+          <div class="skills-section">
+            <h3 class="section-subtitle">USING NOW:</h3>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <img src="./src/static/skills/html.svg" alt="HTML5" />
+                <p>HTML5</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/css.svg" alt="CSS3" />
+                <p>CSS3</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/git.svg" alt="GIT" />
+                <p>Git</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/js.svg" alt="JS" />
+                <p>JAVASCRIPT</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/node.svg" alt="NODE JS" />
+                <p>Node JS</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/npm.svg" alt="NPM" />
+                <p>NPM</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/Formspree.svg" alt="Formspree" />
+                <p>Formspree</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/figma.svg" alt="FIGMA" />
+                <p>FIGMA</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/mongoDb.svg" alt="MongoDB" />
+                <p>MongoDB</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/mySql.svg" alt="MySQL" />
+                <p>MySQL</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/en.svg" alt="ENGLISH" />
+                <p>ENGLISH (A1/A2)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-section">
+            <h3 class="section-subtitle">LEARNING:</h3>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <img src="./src/static/skills/react.svg" alt="REACT" />
+                <p>REACT</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/ts.svg" alt="TYPE SCRIPT" />
+                <p>TYPE SCRIPT</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/jest.svg" alt="jest" />
+                <p>Jest</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/sass.svg" alt="SASS" />
+                <p>SASS</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/bootstrap.svg" alt="Bootstrap" />
+                <p>Bootstrap</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/tailwind.svg" alt="TailwindCSS" />
+                <p>TailwindCSS</p>
+              </div>
+              <div class="skill-item">
+                <img src="./src/static/skills/pyton.svg" alt="pyton" />
+                <p>Pyton</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="pre-footer">
+          <img
+            src="./src/static/window/pre-footer.svg"
+            alt="pre-footer-image"
+          />
+          <h2>PORTFOLIO</h2>
+        </section>
+
+        <section id="contact" class="contact-me">
+          <div class="contact-me-container">
+            <h2>CONTACT</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore,
+              esse.
+            </p>
+            <form
+              class="contact-form"
+              action="https://formspree.io/f/mwvajyja"
+              method="POST"
+            >
+              <input
+                type="text"
+                name="name"
+                placeholder="ENTER YOUR NAME*"
+                required
+              />
+              <input
+                type="text"
+                name="contact"
+                placeholder="ENTER YOUR CONTACT*"
+                required
+              />
+              <textarea
+                name="message"
+                placeholder="YOUR MESSAGE*"
+                required
+              ></textarea>
+              <button type="submit">SUBMIT</button>
+            </form>
+            <p id="success-message" style="display: none">
+              Message sent successfully!
+            </p>
+          </div>
         </section>
       </main>
 
-      <footer class="site-footer"></footer>
+      <footer class="site-footer">
+        <img src="/src/static/window/ic_baseline-double-arrow.svg" alt="" />
+        <a class="back-to-top" id="backToTop">BACK TO TOP</a>
+        <div class="my-link-footer">
+          <a href="mailto:karpovechen@gmail.com" target="_blank"
+            ><img src="./src/static/icons/mail.svg" alt="Mail"
+          /></a>
+          <a
+            href="https://github.com/KARPOVECHEN?tab=repositories"
+            target="_blank"
+            ><img src="./src/static/icons/git.svg" alt="GitHub"
+          /></a>
+          <a
+            href="https://www.linkedin.com/in/bohdan-karpinskyi-631a693b4/"
+            target="_blank"
+            ><img src="./src/static/icons/lindn.svg" alt="Lindin"
+          /></a>
+        </div>
+      </footer>
     </div>
+    <script src="./src/main.js"></script>
   </body>
 </html>
