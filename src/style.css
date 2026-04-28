@@ -1,63 +1,3 @@
-/* @media (max-width: 1024px) {
-}
-@media (max-width: 768px) { */
-/* .site-header {
-    min-height: auto;
-    padding: 15px 0;
-  }
-
-  .container-header {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-  }
-
-  .nav a {
-    width: auto;
-    min-width: 120px;
-    padding: 12px 20px;
-    height: auto;
-    font-size: 14px;
-  }
-
-  .nav a:last-child {
-    padding: 12px 28px;
-  } */
-/* }
-@media (max-width: 480px) {
-  .logo {
-    width: 48px;
-    height: 48px;
-  }
-
-  .logo span::before {
-    font-size: 24px;
-    left: 6px;
-    top: 3px;
-  }
-
-  .logo span::after {
-    font-size: 24px;
-    left: 20px;
-    top: 16px;
-  }
-
-  .nav {
-    flex-direction: column;
-    width: 100%;
-    align-items: center;
-  }
-
-  .nav a {
-    width: 90%;
-    max-width: 260px;
-  }
-} */
 /* ==============================================================
    1. ШАПКА И НАВИГАЦИЯ (HEADER & BURGER MENU)
    ============================================================== */
@@ -66,7 +6,6 @@
   position: fixed;
   z-index: 4;
   width: 100%;
-  margin-top: -66px;
 }
 .conteiner {
 }
@@ -97,7 +36,6 @@
 .menu li {
   display: flex;
   width: 147px;
-  /* height: 46px; */
   flex-direction: column;
   justify-content: center;
   color: #fff;
@@ -130,26 +68,7 @@
   color: #ffffff;
   transition: 0.3s;
 }
-/* ------------------------------------------------------------ */
 
-/* -------------------------------------------------------------- */
-/* -------------------------------------------------------------- */
-/* -------------------------------------------------------------- */
-/* 
-.site-header {
-  display: flex;
-
-  background-color: #ec2727;
-  min-height: 66px;
-  align-items: center;
-}
-
-.container-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-around;
-  width: 100%;
-} */
 .logo {
   display: inline-flex;
   align-items: center;
@@ -160,6 +79,7 @@
   border-radius: 14px;
   text-decoration: none;
   color: transparent;
+  cursor: pointer;
 }
 
 .logo span {
@@ -178,7 +98,6 @@
   font-family: Tahoma, sans-serif;
   color: #ffffff;
   left: 5px;
-  /* top: 3px; */
   line-height: 1;
 }
 
@@ -191,35 +110,9 @@
   font-family: Tahoma, sans-serif;
   color: #ffffff;
   left: 25px;
-  /* top: 19px; */
   line-height: 1;
   z-index: 3;
 }
-/* .nav {
-  display: flex;
-}
-.nav a {
-  display: flex;
-  width: 147px;
-  height: 46px;
-  flex-direction: column;
-  justify-content: center;
-  color: #fff;
-  text-align: center;
-  font-family: Arial, sans-serif;
-  font-size: 17px;
-  font-style: normal;
-  font-weight: 700;
-  line-height: normal;
-}
-
-.nav a:last-child {
-  background: white;
-  color: black;
-  border-radius: 999px;
-  font-weight: 700;
-  text-decoration: none;
-} */
 
 /* ==============================================================
    2. ГЛАВНЫЙ ЭКРАН (HERO SECTION)
@@ -230,11 +123,9 @@
   height: 60vh;
   position: relative;
   padding-left: 80px;
-  padding-top: 60px;
+  padding-top: 85px;
   background: #d8d8d8;
   overflow: hidden;
-
-  margin-top: 66px;
 }
 
 .my-container::after {
@@ -300,9 +191,9 @@
   border-radius: 4px;
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
 }
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
+/* ==============================================================
+   3. О СЕБЕ (ABOUT SECTION)
+   ============================================================== */
 
 .about-container {
   background: linear-gradient(90deg, #000, #000080);
@@ -322,7 +213,6 @@
   font-weight: 800;
   line-height: 1;
   color: #ffffff;
-  max-width: 6ch;
   margin-bottom: 10px;
   font-family: Arial, sans-serif;
 }
@@ -344,9 +234,10 @@
   font-family: Arial, sans-serif;
 }
 
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
+/* ==============================================================
+   4. НАВЫКИ (SKILLS SECTION)
+   ============================================================== */
+
 .skills-container {
   max-width: 900px;
   margin: 0 auto;
@@ -410,9 +301,9 @@
   letter-spacing: 1px;
 }
 
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
+/* ==============================================================
+   5. ПРЕ-ФУТЕР (PRE-FOOTET SECTION)
+   ============================================================== */
 .pre-footer {
   margin: 0 auto;
   text-align: center;
@@ -429,9 +320,9 @@
   letter-spacing: 5px;
 
   position: absolute;
-  top: 50%; /* центр по вертикали */
-  left: 50%; /* центр по горизонтали */
-  transform: translate(-50%, -50%); /* смещение точного центр */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   z-index: 2;
 }
 
@@ -444,18 +335,19 @@
   border-top: 4px solid #000000;
 }
 
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
+/* ==============================================================
+   6. ФОРМА (FORM SECTION)
+   ============================================================== */
+
 .contact-me {
   padding: 75px 20px;
-  /* background: #f9f9f9; */
+
   font-family: Arial, sans-serif;
 }
 
 .contact-me-container {
-  max-width: 700px; /* ограничиваем ширину */
-  margin: 0 auto; /* центрируем */
+  max-width: 700px;
+  margin: 0 auto;
   text-align: center;
 }
 
@@ -470,7 +362,6 @@
 .contact-me-container p {
   margin-bottom: 20px;
   font-size: 16px;
-  /* color: #555; */
 }
 
 .contact-form {
@@ -517,9 +408,10 @@
   background: #000000;
   color: #ffffff;
 }
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
-/* ----------------------------------------------------- */
+/* ==============================================================
+   7. ФУТЕР (FOOTER)
+   ============================================================== */
+
 .site-footer {
   background-color: #000000;
   color: #ffffff;
@@ -535,31 +427,6 @@
   height: auto;
 }
 
-/* .back-to-top {
-  font-family: Arial, sans-serif;
-  font-size: 20px;
-  font-weight: 900;
-  cursor: pointer;
-  color: #ffffff;
-  text-decoration: none;
-  display: flex;
-  flex-direction: column; 
-  align-items: center;
-  gap: 8px;
-
-  width: 200px;            
-  height: 60px;             
-  justify-content: center;   
-  transition: all 0.3s ease;
-}
-
-.back-to-top:hover {
-  box-shadow: 0 0 12px rgba(255, 255, 255, 0.6); 
-  transform: scale(1.05);                        
-  color: black;
-  background-color: #ffffff;
-} */
-
 .back-to-top {
   font-family: Arial, sans-serif;
   font-size: 20px;
@@ -568,19 +435,19 @@
   color: #ffffff;
   text-decoration: none;
   display: flex;
-  flex-direction: column; /* стрелки сверху, текст снизу */
+  flex-direction: column;
   align-items: center;
   gap: 8px;
 
-  width: 200px; /* фиксированная ширина */
-  height: 60px; /* фиксированная высота */
-  justify-content: center; /* центрируем текст */
-  transition: all 0.3s ease; /* плавный эффект */
+  width: 200px;
+  height: 60px;
+  justify-content: center;
+  transition: all 0.3s ease;
 }
 
 .back-to-top:hover {
-  box-shadow: 0 0 12px rgba(255, 255, 255, 0.6); /* тень вместо изменения размеров */
-  transform: scale(1.05); /* лёгкое увеличение */
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+  transform: scale(1.05);
   color: black;
   background-color: #ffffff;
 }
@@ -600,27 +467,9 @@
 }
 
 /* ==============================================================
-   3. О СЕБЕ (ABOUT SECTION)
+   8. АДАПТИВ
    ============================================================== */
-
-/* ==============================================================
-   4. НАВЫКИ (SKILLS SECTION)
-   ============================================================== */
-
-/* ==============================================================
-   5. ПРЕ-ФУТЕР (PRE-FOOTET SECTION)
-   ============================================================== */
-/* ==============================================================
-   6. ФОРМА (FORM SECTION)
-   ============================================================== */
-
-/* ==============================================================
-   7. ФУТЕР (FOOTER)
-   ============================================================== */
-
-/* ==============================================================
-   8. АДАПТИВНОСТЬ
-   ============================================================== */
+/* АДАПТИВ 1024 */
 @media (max-width: 1024px) {
   .header_wrap {
     flex-direction: row-reverse;
@@ -636,17 +485,13 @@
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    /* gap: 20px; */
   }
   .menu li {
     width: 100%;
     font-size: 28px;
     margin-top: 10px;
-    /* height: 90px; */
-    /* background-color: blueviolet; */
   }
   .menu li a {
-    /* background-color: rgb(0, 0, 0); */
     padding: 15px 0px;
   }
   .menu li:hover {
@@ -702,6 +547,7 @@
     overflow: hidden;
   }
 }
+/* АДАПТИВ 900 */
 @media (max-width: 900px) {
   .my-container p:nth-of-type(1) {
     font-size: 44px;
@@ -719,6 +565,7 @@
     margin-bottom: 30px;
   }
 }
+/* АДАПТИВ 768 */
 @media (max-width: 768px) {
   .my-container {
     padding-left: 50px;
@@ -735,6 +582,7 @@
     margin: 0 50px;
   }
 }
+/* АДАПТИВ 480 */
 @media (max-width: 480px) {
   .my-container {
     padding-left: 20px;

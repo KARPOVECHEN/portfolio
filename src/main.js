@@ -3,6 +3,7 @@ const popup = document.querySelector("#popup");
 const menu = document.querySelector("#menu").cloneNode(1);
 const topBtn = document.querySelector("#backToTop");
 const body = document.body;
+const logo = document.querySelector(".logo");
 
 // слушатель на клик по меню бургер
 hamb.addEventListener("click", hambHandler);
@@ -37,13 +38,18 @@ function popupRender() {
     });
   });
 }
+// прокрутка вверх logo click
+logo.addEventListener("click", (e) => {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
 
-// прокрутка вверх
-topBtn.addEventListener("click", function (e) {
+// прокрутка вверх back to top
+topBtn.addEventListener("click", (e) => {
   e.preventDefault();
   window.scrollTo({ top: 0, behavior: "smooth" });
 
-  // закрывть попап если он открыт
+  // закрыть попап если он открыт
   popup.classList.remove("open");
   hamb.classList.remove("active");
   body.classList.remove("noscroll");
