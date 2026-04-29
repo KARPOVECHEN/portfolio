@@ -17,6 +17,7 @@
   min-height: 66px;
   align-items: center;
   position: fixed;
+  top: 0px;
   z-index: 5;
 }
 /* -- */
@@ -41,7 +42,7 @@
   color: #fff;
   text-align: center;
   font-family: Arial, sans-serif;
-  font-size: 17px;
+  font-size: 1.2rem;
   font-style: normal;
   font-weight: 700;
   line-height: normal;
@@ -93,7 +94,7 @@
 .logo span::before {
   content: "B";
   position: absolute;
-  font-size: 28px;
+  font-size: 1.8rem;
   font-weight: 800;
   font-family: Tahoma, sans-serif;
   color: #ffffff;
@@ -105,7 +106,7 @@
 .logo span::after {
   content: "K";
   position: absolute;
-  font-size: 28px;
+  font-size: 1.8rem;
   font-weight: 800;
   font-family: Tahoma, sans-serif;
   color: #ffffff;
@@ -124,7 +125,7 @@
   position: relative;
   padding-left: 80px;
   padding-top: 85px;
-  background: #d8d8d8;
+  background: #ffffff;
   overflow: hidden;
 }
 
@@ -149,7 +150,7 @@
 }
 /* Hi, I am */
 .my-container h2 {
-  font-size: 32px;
+  font-size: 1.8rem;
   font-weight: 700;
   color: #000;
   margin-bottom: 12px;
@@ -158,7 +159,7 @@
 
 /* имя */
 .my-container p:nth-of-type(1) {
-  font-size: 64px;
+  font-size: 4rem;
   font-weight: 800;
   line-height: 1;
   color: #000;
@@ -169,7 +170,7 @@
 
 /* профессия */
 .my-container p:nth-of-type(2) {
-  font-size: 20px;
+  font-size: 1.4rem;
   font-weight: 600;
   color: #8c8c8c;
   margin-bottom: 28px;
@@ -205,28 +206,28 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 60px 1% 1% 80px;
+  padding: 60px 0 0 80px;
   max-width: 60%;
 }
 .about-container h2 {
-  font-size: 32px;
+  font-size: 2.3rem;
   font-weight: 800;
   line-height: 1;
   color: #ffffff;
   margin-bottom: 10px;
-  font-family: Arial, sans-serif;
+  font-family: Tahoma, sans-serif;
 }
 .about-container p {
   color: #fff;
   text-align: justify;
-  font-family: "Open Sans";
-  font-size: 15px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
-  line-height: 138.682%;
+  line-height: 1.4;
+  font-family: Arial, sans-serif;
 }
 .about-container a {
-  font-size: 15px;
+  font-size: 1.3rem;
   font-weight: 600;
   color: #8c8c8c;
   margin-top: 20px;
@@ -239,10 +240,10 @@
    ============================================================== */
 
 .skills-container {
-  max-width: 900px;
+  max-width: 90%;
   margin: 0 auto;
   text-align: center;
-  font-family: sans-serif;
+  font-family: Tahoma, sans-serif;
   padding: 75px 20px 0px 20px;
   color: #000000;
 }
@@ -254,6 +255,7 @@
   padding: 10px 40px;
   margin-bottom: 50px;
   letter-spacing: 5px;
+  width: 200px;
 }
 
 /* подзаголовки слева  */
@@ -292,7 +294,7 @@
   object-fit: contain;
   margin-bottom: 15px;
 }
-/* подпись картинки технологии */
+/* подпись технологии */
 .skill-item p {
   margin: 0;
   font-size: 0.8rem;
@@ -300,7 +302,42 @@
   text-transform: uppercase;
   letter-spacing: 1px;
 }
+/* projectsprojectsprojectsprojectsprojects */
+.projects-section {
+  background: linear-gradient(90deg, #000, #000080);
+  /* background-color: cornflowerblue; */
+  min-height: 95px;
+  width: 100%;
+  margin: 0 auto;
+  /* align-items: center; */
+  position: relative;
+}
+.projects-section a {
+  color: #ffffff;
+  cursor: pointer;
+  /* width: 100%; */
+  /* height: auto; */
+  /* border-bottom: 4px solid #000000; */
+  /* border-top: 4px solid #000000; */
+  display: inline-block;
+  border: 4px solid #ffffff;
+  padding: 10px 40px;
+  letter-spacing: 5px;
+  /* font-family: Tahoma, sans-serif; */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  /* padding: 10px 40px; */
+  /* letter-spacing: 5px; */
+  font-family: Tahoma, sans-serif;
+  font-size: 1.8rem;
+  text-transform: uppercase;
 
+  width: 300px;
+  text-align: center;
+}
 /* ==============================================================
    5. ПРЕ-ФУТЕР (PRE-FOOTET SECTION)
    ============================================================== */
@@ -318,12 +355,14 @@
   border: 4px solid #000000;
   padding: 10px 40px;
   letter-spacing: 5px;
-
+  font-family: Tahoma, sans-serif;
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   z-index: 2;
+  width: 300px;
+  text-align: center;
 }
 
 .pre-footer img {
@@ -331,8 +370,8 @@
   display: block;
   width: 100%;
   height: auto;
-  border-bottom: 4px solid #000000;
-  border-top: 4px solid #000000;
+  /* border-bottom: 4px solid #000000;
+  border-top: 4px solid #000000; */
 }
 
 /* ==============================================================
@@ -357,11 +396,14 @@
   padding: 10px 40px;
   letter-spacing: 5px;
   margin-bottom: 20px;
+  font-family: Tahoma, sans-serif;
+  width: 300px;
+  text-align: center;
 }
 
 .contact-me-container p {
   margin-bottom: 20px;
-  font-size: 16px;
+  font-size: 1rem;
 }
 
 .contact-form {
@@ -378,7 +420,7 @@
   border-bottom: 4px solid #000;
   border-top: none;
   border-right: none;
-  font-size: 15px;
+  font-size: 0.9rem;
   font-family: sans-serif;
 }
 
@@ -390,12 +432,11 @@
 .contact-form button {
   display: inline-block;
   max-width: fit-content;
-
   margin: 0 auto;
   text-align: center;
-
-  font-size: 18px;
+  font-size: 1.15rem;
   font-weight: 700;
+  font-family: Tahoma, sans-serif;
   text-transform: uppercase;
   padding: 12px 40px;
   border-left: 4px solid #000;
@@ -415,21 +456,22 @@
 .site-footer {
   background-color: #000000;
   color: #ffffff;
-  height: 25vh;
+  min-height: 25vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 20px 0px;
+  padding: 20px 0px 30px 0px;
   gap: 15px;
 }
+
 .site-footer img {
   width: 50px;
   height: auto;
 }
 
 .back-to-top {
-  font-family: Arial, sans-serif;
-  font-size: 20px;
+  font-family: Tahoma, sans-serif;
+  font-size: 1.4rem;
   font-weight: 900;
   cursor: pointer;
   color: #ffffff;
@@ -438,7 +480,6 @@
   flex-direction: column;
   align-items: center;
   gap: 8px;
-
   width: 200px;
   height: 60px;
   justify-content: center;
@@ -488,7 +529,7 @@
   }
   .menu li {
     width: 100%;
-    font-size: 28px;
+    font-size: 1.8rem;
     margin-top: 10px;
   }
   .menu li a {
@@ -550,11 +591,11 @@
 /* АДАПТИВ 900 */
 @media (max-width: 900px) {
   .my-container p:nth-of-type(1) {
-    font-size: 44px;
+    font-size: 3rem;
   }
-  .my-container {
+  /* .my-container {
     height: 45vh;
-  }
+  } */
 
   .skill-item img {
     width: 60px;
@@ -571,34 +612,59 @@
     padding-left: 50px;
   }
   .my-container::after {
-    width: 40%;
+    width: 30%;
   }
   .about-container span {
     max-width: 90%;
     padding: 60px 1% 1% 50px;
+  }
+  .skills-container {
+    max-width: 90%;
+
+    padding: 75px 20px 0px 20px;
+  }
+  .skills-grid {
+    gap: 20px 0px;
   }
   .contact-me-container {
     max-width: 700px;
     margin: 0 50px;
   }
 }
+/* АДАПТИВ 510
+@media (max-width: 768px) {
+  .my-container::after {
+    width: 40%;
+  }
+} */
 /* АДАПТИВ 480 */
 @media (max-width: 480px) {
   .my-container {
-    padding-left: 20px;
+    /* padding-left: 20px; */
+  }
+  .my-container::after {
+    display: none;
   }
   .about-container span {
     max-width: 90%;
-    padding: 60px 1% 1% 20px;
+    /* padding: 60px 1% 1% 20px; */
   }
   .main-title {
-    font-size: 16px;
+    font-size: 1rem;
   }
   .section-subtitle {
-    font-size: 16px;
+    font-size: 1rem;
+  }
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .projects-section a {
+    font-size: 1rem;
+    width: 200px;
   }
   .pre-footer h2 {
-    font-size: 16px;
+    font-size: 1rem;
+    width: 200px;
   }
 
   .contact-me-container {
@@ -606,6 +672,7 @@
     margin: 0 20px;
   }
   .contact-me-container h2 {
-    font-size: 16px;
+    font-size: 1rem;
+    width: 200px;
   }
 }

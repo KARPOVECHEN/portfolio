@@ -4,7 +4,7 @@ const menu = document.querySelector("#menu").cloneNode(1);
 const topBtn = document.querySelector("#backToTop");
 const body = document.body;
 const logo = document.querySelector(".logo");
-
+const projects = document.querySelector(".projects");
 // слушатель на клик по меню бургер
 hamb.addEventListener("click", hambHandler);
 
@@ -53,4 +53,9 @@ topBtn.addEventListener("click", (e) => {
   popup.classList.remove("open");
   hamb.classList.remove("active");
   body.classList.remove("noscroll");
+});
+
+projects.addEventListener("click", (e) => {
+  e.preventDefault();
+  alert("Coming soon...");
 });
